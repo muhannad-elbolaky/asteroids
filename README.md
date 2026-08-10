@@ -1,0 +1,1 @@
+[![Boot.dev Build Asteroids using Python and Pygame certificate](https://qvault-webapp-dynamic-assets.storage.googleapis.com/certificates/169b10a9-ca6f-4e46-9106-c58ea38d5cb8.jpeg?v=1786344941)](https://www.boot.dev/certificates/169b10a9-ca6f-4e46-9106-c58ea38d5cb8)
